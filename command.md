@@ -1,0 +1,5 @@
+- npm install prisma --save-dev
+- npx prisma init
+- npm i pubnub
+- npm install --save @nestjs/swagger
+- npm i --save @nestjs/config
